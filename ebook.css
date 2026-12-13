@@ -11,8 +11,15 @@
   font-size: 1.5em;
 }
 
+.cover-mark {
+  display: block;
+  font-size: 3em;
+  line-height: 1.15;
+  text-align: center;
+}
+
 .mnemonic {
-  color: #820000;
+  color: #0046aa;
 }
 
 .reading, .parts, .note, .sources {

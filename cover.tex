@@ -5,7 +5,6 @@
 \pagestyle{empty}
 \setmainfont{FreeSerif}
 \newfontfamily\Cuneiform{NotoSansCuneiform-Regular.ttf}[Path=fonts/]
-\directlua{book = require('book')}
 
 \definecolor{Slate}{cmyk}{.69,.48,.35,.49}
 \definecolor{Cream}{cmyk}{.02,.04,.12,0}
@@ -16,12 +15,6 @@
 \definecolor{ClayDark}{cmyk}{.12,.54,.66,.32}
 \definecolor{Incision}{cmyk}{.14,.58,.64,.55}
 
-% The cover uses the same HOUSE + BIG = PALACE example as the title page.
-\newcommand{\ExampleSign}[4]{%
-  \shortstack[c]{\Cuneiform\fontsize{43}{46}\selectfont #2\\[6pt]%
-  \rmfamily\fontsize{10}{12}\selectfont #3\\[4pt]%
-  \sffamily\fontsize{8}{10}\selectfont #4}}
-\newcommand{\Entry}[1]{\directlua{book.example(#1)}}
 \newsavebox{\SpineLabel}
 
 \begin{document}
@@ -92,15 +85,9 @@
             .. controls (75,548) and (88,559) .. (109,563)
             .. controls (191,573) and (315,573) .. (398,562)
             .. controls (420,558) and (430,547) .. (431,525);
-          \draw[ClayDark,line width=.7bp] (80,406) -- (419,406) (80,528) -- (419,528);
-
-          \node[inner sep=0,text=Incision] at (119,474) {\Entry{92}};
-          \node[inner sep=0,text=Incision,font=\rmfamily\fontsize{22}{24}\selectfont]
-            at (171,457) {+};
-          \node[inner sep=0,text=Incision] at (226,474) {\Entry{59}};
-          \node[inner sep=0,text=Incision,font=\rmfamily\fontsize{22}{24}\selectfont]
-            at (281,457) {=};
-          \node[inner sep=0,text=Incision] at (363,474) {\Entry{200}};
+          \node[align=center,inner sep=0,text=Incision,
+            font=\Cuneiform\fontsize{88}{101}\selectfont]
+            at (251,470) {𒈗\\𒊩};
         \end{scope}
 
         \draw[Rule,line width=.6bp] (44,665) -- (460,665);

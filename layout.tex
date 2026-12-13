@@ -15,10 +15,8 @@
 
 \definecolor{MutedColor}{HTML}{6E6E6E}
 \definecolor{ReferenceColor}{HTML}{0046AA}
-\definecolor{MnemonicColor}{HTML}{820000}
 \newcommand{\muted}[1]{\textcolor{MutedColor}{#1}}
 \newcommand{\blue}[1]{\textcolor{ReferenceColor}{#1}}
-\newcommand{\red}[1]{\textcolor{MnemonicColor}{#1}}
 
 \hypersetup{pdftitle={Remembering Sumerian},linktoc=all}
 \renewcommand{\contentsname}{The learning order}
@@ -102,7 +100,7 @@
       \raggedright
       {\large\bfseries\blue{\hyperlink{reference-#1}{#4}}\par}%
       \IfBlankF{#5}{{\footnotesize\blue{#5}\par}}%
-      {\small\red{#6}\par}%
+      {\small\blue{#6}\par}%
     \end{minipage}%
     \hfill{\color{MutedColor}\vrule width .25pt height 2.65em depth 1.3em}\hfill
     \begin{minipage}{.24\linewidth}

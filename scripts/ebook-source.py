@@ -33,7 +33,6 @@ def guide():
     preamble = r"""
 \newcommand{\ReferenceHeading}[1]{\chapter*{#1}}
 \newcommand{\blue}[1]{#1}
-\newcommand{\red}[1]{#1}
 \newcommand{\Part}[2]{\href{\#sign-#1}{#2}}
 \begin{document}
 """
@@ -63,7 +62,7 @@ def card(entry, entries, helpers):
         f'<p class="sign">{text(entry["glyph"])} '
         f'<a href="#reading-{number}"><strong>{text(entry["sign_name"])}</strong></a></p>'
     )
-    yield f'<p class="mnemonic">{text(entry["mnemonic"])}</p>'
+    yield f'<p><span class="mnemonic">{text(entry["mnemonic"])}</span></p>'
     readings = []
     if reading := entry.get("selected_reading"):
         readings.append(text(reading))
@@ -133,7 +132,7 @@ def manuscript():
         '<title>Remembering Sumerian</title></head><body>'
     )
     yield "<h1>A Taste of Cun</h1><p>500 signs and written words</p><p>A Heisig-inspired learning order</p>"
-    yield sign_equation(ROOT / "remembering-sumerian.tex", entries)
+    yield '<p><span class="cover-mark cuneiform">𒈗<br>𒊩</span></p>'
     yield guide()
     introduction = volumes[0]
     for key in ("scope", "visual_scope", "method"):
