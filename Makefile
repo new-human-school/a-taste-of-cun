@@ -34,6 +34,10 @@ pdf: build
 
 open open-pdf: pdf
 
+.PHONY: db
+db:
+	@printf '%s\n' '{"version":1,"kind":"pdf","path":"$(PDF)","target":"build","title":"A Taste of Cun","notes":"# A Taste of Cun\n\nThe Sumerian print interior. Edit the manuscript in `chapters/` and sign entries in `src/`. Run `make build` to refresh the interior or `make cover` to regenerate the wrap."}'
+
 # Set COVER_INTERIOR to use an existing PDF, or let Make build the book.
 cover publish-kdp: $(if $(filter $(PDF),$(COVER_INTERIOR)),$(PDF)) $(BOOK_RELEASE)
 
